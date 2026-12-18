@@ -30,8 +30,6 @@ omarchy theme remove sleighride
 
 - Windows, menus and notifications in deep wine, with moon-cream text and a fairy-light amber accent.
 - Terminal colors taken from the wallpaper: coral and orange from the bands, moon gold, holly green and a cool periwinkle.
-- Yaru folder icons, whose orange sits right on the wallpaper's bands.
-- A boot screen with the snow-capped pixel wordmark: pick it in the Omarchy menu under Appearance → Unlock.
 
 ## Wallpapers
 

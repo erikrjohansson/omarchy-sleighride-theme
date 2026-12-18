@@ -2,7 +2,7 @@
 
 ## Omarchy artwork
 
-The boot screen logo (`unlock.png`, also shown in `preview-unlock.png`) and the First snow wallpaper (`backgrounds/02-first-snow.webp` and its intro) are built on the Omarchy wordmark, recolored to the Sleighride moon cream with snow added on top.
+The First snow wallpaper (`backgrounds/02-first-snow.webp` and its intro) is built on the Omarchy wordmark, recolored to the Sleighride moon cream with snow added on top.
 
 Upstream: https://github.com/omacom/omarchy
 
